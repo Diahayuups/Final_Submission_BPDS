@@ -1,0 +1,71 @@
+{
+  "model_name": "Tuned Gradient Boosting",
+  "best_params": {
+    "clf__learning_rate": 0.05,
+    "clf__max_depth": 3,
+    "clf__n_estimators": 200,
+    "clf__subsample": 0.9
+  },
+  "cv_roc_auc": 0.9502,
+  "test_metrics": {
+    "accuracy": 0.9325,
+    "precision": 0.9094,
+    "recall": 0.919,
+    "f1_score": 0.9142,
+    "roc_auc": 0.9714,
+    "pr_auc": 0.9709
+  },
+  "base_num_features": [
+    "Curricular_units_1st_sem_enrolled",
+    "Curricular_units_1st_sem_evaluations",
+    "Curricular_units_1st_sem_approved",
+    "Curricular_units_1st_sem_grade",
+    "Curricular_units_2nd_sem_enrolled",
+    "Curricular_units_2nd_sem_evaluations",
+    "Curricular_units_2nd_sem_approved",
+    "Curricular_units_2nd_sem_grade",
+    "Age_at_enrollment",
+    "Admission_grade",
+    "Previous_qualification_grade",
+    "Tuition_fees_up_to_date",
+    "Debtor",
+    "Scholarship_holder",
+    "Gender",
+    "Daytime_evening_attendance",
+    "Displaced"
+  ],
+  "cat_features": [
+    "Course"
+  ],
+  "engineered_features": [
+    "Approval_rate_1st_sem",
+    "Approval_rate_2nd_sem",
+    "Grade_trend",
+    "Total_approved_units"
+  ],
+  "course_map": {
+    "33": "Biofuel Production Tech.",
+    "171": "Animation & Multimedia Design",
+    "8014": "Social Service (Evening)",
+    "9003": "Agronomy",
+    "9070": "Communication Design",
+    "9085": "Veterinary Nursing",
+    "9119": "Informatics Engineering",
+    "9130": "Equinculture",
+    "9147": "Management",
+    "9238": "Social Service",
+    "9254": "Tourism",
+    "9500": "Nursing",
+    "9556": "Oral Hygiene",
+    "9670": "Advertising & Marketing Mgmt.",
+    "9773": "Journalism & Communication",
+    "9853": "Basic Education",
+    "9991": "Management (Evening)"
+  },
+  "enrolled_risk_summary": {
+    "total_enrolled": 794,
+    "high_risk": 313,
+    "medium_risk": 129,
+    "low_risk": 352
+  }
+}
